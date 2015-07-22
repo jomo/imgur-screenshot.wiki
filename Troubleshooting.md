@@ -1,3 +1,8 @@
+Make sure you're using the latest version!
+```shell
+imgur-screenshot.sh -u
+```
+
 Common causes of issues might be:
 
 * (scrot) You pressed <kbd>any</kbd> key during selection
