@@ -3,7 +3,7 @@ Config options are explained below.
 The default config can be overridden at `~/.config/imgur-screenshot/settings.conf`:
 
 ```bash
-imgur_anon_id="486690f872c678126a2c09a9e196ce1b"
+imgur_anon_id="9e603f08c0e541c"
 imgur_icon_path="$HOME/Pictures/imgur.png"
 imgur_acct_key=""
 imgur_secret=""
@@ -31,7 +31,7 @@ keep_file="true"
 check_update="true"
 ```
 
-* imgur_anon_key
+* imgur_anon_id
 
   > The imgur API key used for anonymous upload. Don't change this unless you have [a valid key](http://api.imgur.com/#register)
 
