@@ -3,7 +3,7 @@ Config options are explained below.
 The default config can be overridden at `~/.config/imgur-screenshot/settings.conf`:
 
 ```bash
-imgur_anon_key="486690f872c678126a2c09a9e196ce1b"
+imgur_anon_id="486690f872c678126a2c09a9e196ce1b"
 imgur_icon_path="$HOME/Pictures/imgur.png"
 imgur_acct_key=""
 imgur_secret=""
