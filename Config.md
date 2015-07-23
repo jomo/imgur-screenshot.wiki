@@ -33,15 +33,15 @@ check_update="true"
 
 * imgur_anon_id
 
-  > The imgur API key used for anonymous upload. Don't change this unless you have [a valid key](http://api.imgur.com/#register)
+  > The imgur API key used for anonymous upload. Don't change this unless you have [a valid key](http://api.imgur.com/#register). Note that you can put your API key (client id) here to upload anonymously using that.
 
 * imgur_acct_key
 
-  > The imgur API key used to upload to your account.
+  > The imgur API key (client id) used to upload to your account.
 
 * imgur_secret
 
-  > The imgur API secret. Don't change this unless you have [a valid secret](http://api.imgur.com/#register) and would like to upload to your account.
+  > The imgur API secret (client secret). Don't change this unless you have [a valid secret](http://api.imgur.com/#register) and would like to upload to your account.
 
 * imgur_icon_path
 
