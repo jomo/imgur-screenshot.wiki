@@ -94,6 +94,9 @@ check_update="true"
 
   > Command to create a selective screenshot and save it to `%img`
 
+  > scrot has some issues with updating windows such as terminals ([see here](https://i.imgur.com/BDdLp.png)), in which case you can install
+  > [maim](https://github.com/naelstrof/maim) with [slop](https://github.com/naelstrof/slop) and set this to `maim -s %img`.
+
 * screenshot_window_command
 
   > Command to grab the active window and save it to `%img`
