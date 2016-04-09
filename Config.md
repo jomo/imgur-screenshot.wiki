@@ -3,29 +3,37 @@ Config options are explained below.
 The default config can be overridden at `~/.config/imgur-screenshot/settings.conf`:
 
 ```bash
-imgur_anon_id="9e603f08c0e541c"
-imgur_icon_path="$HOME/Pictures/imgur.png"
+imgur_anon_id="ea6c0ef2987808e"
+imgur_icon_path="${HOME}/Pictures/imgur.png"
+
 imgur_acct_key=""
 imgur_secret=""
 login="false"
 album_title=""
 album_id=""
-credentials_file="$HOME/.config/imgur-screenshot/credentials.conf"
+credentials_file="${HOME}/.config/imgur-screenshot/credentials.conf"
+
 file_name_format="imgur-%Y_%m_%d-%H:%M:%S.png" # when using scrot, must end with .png!
-file_dir="$HOME/Pictures"
+file_dir="${HOME}/Pictures"
+
 upload_connect_timeout="5"
 upload_timeout="120"
 upload_retries="1"
-screenshot_select_command="scrot -s %img" # OS X: "screencapture -i %img"
-screenshot_window_command="scrot %img" # OS X: "screencapture -iWa %img"
+
+screenshot_select_command="scrot -s %img"
+screenshot_window_command="scrot %img"
+screenshot_full_command="scrot %img"
+open_command="xdg-open %url"
+open="true"
+
+mode="select"
 edit_command="gimp %img"
 edit="false"
-exit_on_selection_fail="true"
-edit_on_selection_fail="false"
 exit_on_album_creation_fail="true"
-open_command="xdg-open %url" # OS X: "open %url"
-open="true"
-log_file="$HOME/.imgur-screenshot.log"
+
+log_file="${HOME}/.imgur-screenshot.log"
+
+auto_delete=""
 copy_url="true"
 keep_file="true"
 check_update="true"
