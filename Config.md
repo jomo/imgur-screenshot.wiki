@@ -21,7 +21,7 @@ upload_timeout="120"
 upload_retries="1"
 
 screenshot_select_command="scrot -s %img"
-screenshot_window_command="scrot %img"
+screenshot_window_command="scrot -u %img"
 screenshot_full_command="scrot %img"
 open_command="xdg-open %url"
 open="true"
