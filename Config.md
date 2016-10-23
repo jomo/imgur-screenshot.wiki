@@ -74,10 +74,6 @@ check_update="true"
 
   > The file used to store your account credentials
 
-* save_file
-
-  > If set to false, the file will be deleted after upload.
-
 * file_name_format
 
   > The format used for saved screenshots. [more info](http://www.manpages.info/linux/date.1.html)
