@@ -1,6 +1,6 @@
 # Usage
 
-usage: /usr/bin/imgur-screenshot [--debug] [-c | --check | -v | -h | -u]
+       /usr/bin/imgur-screenshot [--debug] [-c | --check | -v | -h | -u]     
        /usr/bin/imgur-screenshot [--debug] [option]... [file]...
 
       --debug                  Enable debugging, must be first option     
