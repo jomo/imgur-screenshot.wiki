@@ -1,0 +1,28 @@
+# Usage
+
+usage: /usr/bin/imgur-screenshot [--debug] [-c | --check | -v | -h | -u]
+       /usr/bin/imgur-screenshot [--debug] [option]... [file]...
+
+      --debug                  Enable debugging, must be first option     
+  -h, --help                   Show this help, exit     
+  -v, --version                Show current version, exit    
+      --check                  Check if all dependencies are installed, exit    
+  -c, --connect                Show connected imgur account, exit
+  -o, --open <true|false>      Override 'open' config
+  -e, --edit <true|false>      Override 'edit' config
+  -i, --edit-command <command> Override 'edit_command' config (include '%img'), sets --edit 'true'
+  -l, --login <true|false>     Override 'login' config
+  -a, --album <album_title>    Create new album and upload there
+  -A, --album-id <album_id>    Override 'album_id' config
+  -k, --keep-file <true|false> Override 'keep_file' config
+  -d, --auto-delete <s>        Automatically delete image after <s> seconds
+  -u, --update                 Check for updates, exit
+  file                         Upload file instead of taking a screenshot
+
+  -v | --version               Show current version
+
+# Mode overrides
+
+  -s | --select                Set mode="select"
+  -w | --window                Set mode="window"
+  -f | --full                  Set mode="full"
