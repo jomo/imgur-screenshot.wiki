@@ -3,10 +3,7 @@ Make sure you're using the latest version!
 imgur-screenshot.sh -u
 ```
 
-Make sure you have all dependencies installed:
-```shell
-imgur-screenshot.sh --check
-```
+Make sure you have all dependencies installed! (See [README](https://github.com/jomo/imgur-screenshot#dependencies))
 
 Other common causes of issues might be:
 
